@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PROFILE</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<style>
+    body {
+         background-color: lightblue;
+         font-family: Arial, sans-serif;
+         margin: 0;
+         padding-top: 80px;
+    } 
+    header {
+         background-color: #123456;
+         height: 10vh;
+         padding: 5px;
+         position: fixed;
+         top: 0vh;
+         width: 100%;
+         z-index: 999;
+    }
+    .main-nav{
+         list-style: none;
+         display: flex;
+         margin: 0;
+         padding: 0;
+         height: 10vh;
+         align-items: center;
+         box-shadow: 3px 3px 5px rgba(255, 255, 192, 0);
+         position: fixed;
+         top: 0vh;
+         width: 100%;
+    }
+    .main-nav a{
+         text-decoration: none;
+         color: deeppink;
+         transition: font-size 1.5s;
+    }
+    li{
+         padding-right: 1%;
+         padding-left: 1%;
+         height: 10vh;
+         align-items: center;
+         align-content: center;
+         width:150px;
+         text-align: center;
+         transition: background-color 1.5s;
+    }
+    ul li:first-child {
+         margin-left: 0;
+         margin-right: auto;
+    }
+
+    li:hover{
+         background-color: grey;
+    }
+    .bautista a:hover{
+         font-size: 23px;
+    }
+
+    .main-nav img {
+         height: 70px;
+         border-radius: 75%;
+    }
+
+    .profile-card, .info-card {
+        background: rgba(255, 255, 255, 0.9);
+        padding: 30px;
+        border-radius: 20px;
+        box-shadow: 0px 8px 25px rgba(0, 0, 0, 1.0);
+        height: 100%;
+    }
+
+    .profile-img {
+        border: 5px solid darkred;
+        box-shadow: 5px 10px 15px rgba(0,0,0,0.1);
+        transition: transform 0.3s ease;
+    }
+
+    .profile-img:hover {
+        transform: scale(1.03);
+    }
+
+    .social-icons a:hover {
+        color: darkred;
+        transform: translate(-3px);
+        display: inline-block;
+    }
+
+</style>
+</head>
+<body>
+
+<header class="bautista">
+        <ul class="main-nav">
+             <li><a href="index.html">MY PORTFOLIO</a></li>
+             <li><a href ="index.html"><img src="scent.jpg"><a/></li>
+             <li><a href="index.html">HOME PAGE</a></li>
+             <li><a href="aboutme.html">ABOUT ME</a></li>
+             <li><a href ="contacts.html">CONTACTS</a></li>
+             <li><a href ="profile.html">PROFILE</a></li>
+        </ul>
+</header>
+
+<div class="container mt-5">
+    <div class="row justify-content-center g-4">
+
+        <div class="col-lg-5 col-md-6 text-center">
+            <div class="profile-card">
+                <img src="joy.jpeg" alt="Profile Picture" class="rounded-circle img-fluid profile-img" width="150">
+                <h2 ><b> Hascent Joy Bautista</b></h2>
+                <p>BSIT student</p>
+                <p>I believe that learning should be fun and creative.</p>
+
+                <div class="social-icons mb-4">
+                    <a href="https://www.facebook.com/share/14b43hMxBfy/" target="_blank" style="font-size: 40px;">
+                    <i class="fab fa-facebook"></i>
+                    </a>
+                </div>
+
+                <button class="btn btn-primary px-5 py-2 rounded-pill shadow-sm fw-bold">Connect</button>
+            </div>
+        </div>
+
+        <div class="col-lg-5 col-md-6"> 
+            <div class="info-card">
+
+            <h4 class="text-center"><b> Personal Details</b></h4>
+                <p><b><i class="fas fa-user"></i> Full Name:</b> Hascent Joy V. Bautista</p>
+                <p><b><i class="fas fa-birthday-cake"></i> Age:</b> 20 years old</p>
+                <p><b><i class="fas fa-calendar"></i> Birthday:</b> December 11, 2005</p>
+                <p><b><i class="fas fa-location-dot"></i> Address:</b> Malekkeg, Sta. Marcela Apayao</p>
+
+            <h4 class="text-center"><b> Education</b></h4>
+                <p><b><i class="fas fa-graduation-cap"></i> Course:</b> Bachelor of Science in Information Technology</p>
+                <p><b><i class="fas fa-school"></i> School:</b> Apayao State College</p>
+                <p><b><i class="fas fa-book"></i> Year Level:</b> 2nd Year</p>
+
+            <h4 class="text-center"><b> Contacts</b></h4>
+                <p><b><i class="fas fa-phone"></i> Phone:</b> 0965-128-8238</p>
+                <p><b><i class="fas fa-envelope"></i> Email:</b> hascentjoybautista599@gmail.com</p>
+                
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
